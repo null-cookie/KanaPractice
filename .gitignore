@@ -1,0 +1,9 @@
+.DS_Store
+DerivedData/
+*.xcuserstate
+xcuserdata/
+KanaPractice.xcodeproj/
+dist/
+*.ipa
+*.p12
+*.mobileprovision
